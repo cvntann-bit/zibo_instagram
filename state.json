@@ -1574,8 +1574,15 @@
         "status": "failed",
         "error": "{'message': 'Error validating access token: Session has expired on Friday, 27-Nov-26 04:39:37 PST. The current time is Sunday, 29-Nov-26 20:06:23 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AhbHrozE0du-ZgHL8XCOPyR'}"
       }
+    },
+    "280_challenge.jpg": {
+      "instagram": {
+        "attempts": 1,
+        "status": "failed",
+        "error": "{'message': 'Error validating access token: Session has expired on Friday, 27-Nov-26 04:39:37 PST. The current time is Monday, 30-Nov-26 09:01:19 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A2YSzUm68OJ4vtu1_SuQrsN'}"
+      }
     }
   },
   "fired_slots": [],
-  "flip": 149
+  "flip": 150
 }
