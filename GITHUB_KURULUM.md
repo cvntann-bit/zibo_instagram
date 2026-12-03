@@ -34,7 +34,21 @@ Telefondaki GitHub uygulamasından da aynı butonla istediğin an paylaşabilirs
 - **ZiboBot'ta ▶ Botu başlat'a BASMA.** Hem bilgisayar hem GitHub paylaşırsa aynı post iki kez gidebilir. Bilgisayarda sadece Tara/düzenleme yap.
 - **Saatleri değiştirmek:** `.github/workflows/instagram.yml` içindeki `cron` satırları (UTC: İstanbul saatinden 3 çıkar).
 - **Hata olursa** GitHub sana e-posta atar; Actions sekmesinde kırmızı çalıştırmaya tıklayıp logu görürsün.
-- **Instagram tokenı 60 günde biter:** Meta panelinden yeni token al → Secrets'taki `IG_ACCESS_TOKEN`'ı güncelle.
+- **Instagram tokenı 60 günde biter** ama aşağıdaki otomatik yenileme kuruluysa her pazartesi uzatılır, elle bir şey yapman gerekmez.
+  Süresi yine de dolarsa (örn. iş haftalarca kırmızı kaldıysa): Meta panelinden yeni token al → Secrets'taki `IG_ACCESS_TOKEN`'ı güncelle.
+
+## Token otomatik yenileme (bir kez kurulur)
+`.github/workflows/refresh-token.yml` her pazartesi 09:23'te (İstanbul) tokenı yeniler ve `IG_ACCESS_TOKEN` secret'ını kendisi günceller.
+GitHub'ın kendi iş anahtarı secret yazamadığı için bir kez kişisel anahtar vermen gerekir:
+
+1. github.com → sağ üst profil → **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+2. Ad: `zibo-instagram-secrets`, Expiration: istediğin kadar uzun (süresi dolunca bu iş kırmızı olur, yenilersin).
+3. **Repository access → Only select repositories → `zibo_instagram`**.
+4. **Permissions → Repository permissions → Secrets: Read and write** (başka izin gerekmez) → Generate → anahtarı kopyala.
+5. Bu depo → Settings → Secrets and variables → Actions → New repository secret → ad `SECRETS_PAT`, değer = kopyaladığın anahtar.
+6. Actions → "Instagram token yenile" → **Run workflow** → yeşil olmalı, logda "Token yenilendi, yeni süre: 60 gün".
+
+Not: Yenileme yalnız süresi **dolmamış** ve en az 24 saatlik tokenda çalışır. Yeni token koyduğun gün değil, ertesi gün dene.
 
 ## Maliyet
 Özel depoda ayda 2.000 dakika ücretsiz; her çalıştırma ~1 dakika → ayda ~60 dakika. Ücretsiz sınırın çok altında.
