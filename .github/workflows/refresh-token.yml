@@ -1,0 +1,54 @@
+name: Instagram token yenile
+
+# Instagram uzun ömürlü token'ı 60 gün geçerli. Bu iş her pazartesi token'ı yeniler
+# (süre tekrar 60 güne çıkar) ve IG_ACCESS_TOKEN secret'ını kendisi günceller.
+# Gerekli: SECRETS_PAT secret'ı = bu reponun "Secrets: Read and write" izinli fine-grained token'ı.
+# Not: Süresi zaten dolmuş token yenilenemez; o durumda Meta panelinden yeni token alınmalı.
+
+on:
+  schedule:
+    - cron: "23 6 * * 1"   # her pazartesi 09:23 İstanbul
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: instagram-bot
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Token'ı yenile ve secret'ı güncelle
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.SECRETS_PAT }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [ -z "${GH_TOKEN}" ]; then
+            echo "::error::SECRETS_PAT secret'ı yok. GITHUB_KURULUM.md > Token otomatik yenileme adımına bak."
+            exit 1
+          fi
+          case "${IG_ACCESS_TOKEN}" in
+            IG*) ;;
+            *) echo "::error::Token 'IG' ile başlamıyor (Facebook girişi token'ı). Bu iş yalnız Instagram girişi token'ını yenileyebilir."; exit 1 ;;
+          esac
+
+          resp=$(curl -sS -G "https://graph.instagram.com/refresh_access_token" \
+            --data-urlencode "grant_type=ig_refresh_token" \
+            --data-urlencode "access_token=${IG_ACCESS_TOKEN}")
+
+          new=$(printf '%s' "$resp" | jq -r '.access_token // empty')
+          if [ -z "$new" ]; then
+            echo "::error::Yenileme başarısız: $(printf '%s' "$resp" | jq -c '.error // .')"
+            exit 1
+          fi
+          echo "::add-mask::$new"
+          days=$(( $(printf '%s' "$resp" | jq -r '.expires_in') / 86400 ))
+
+          printf '%s' "$new" | gh secret set IG_ACCESS_TOKEN -R "$REPO"
+          echo "Token yenilendi, yeni süre: ${days} gün."
