@@ -1609,6 +1609,13 @@
         "status": "failed",
         "error": "{'message': 'Error validating access token: Session has expired on Friday, 27-Nov-26 04:39:37 PST. The current time is Wednesday, 02-Dec-26 15:01:10 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A_kYSbAaG1p92yJfecbp0Za'}"
       }
+    },
+    "reels/zibo_reel_58_trailer_glowup.mp4": {
+      "instagram": {
+        "attempts": 1,
+        "status": "failed",
+        "error": "{'message': 'Error validating access token: Session has expired on Friday, 27-Nov-26 04:39:37 PST. The current time is Thursday, 03-Dec-26 10:01:12 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A48y5MDoxB8E2XBnqb9jRHR'}"
+      }
     }
   },
   "fired_slots": [],
