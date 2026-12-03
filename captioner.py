@@ -22,7 +22,10 @@ DEFAULT_BRIEF = (
     "Account: @zibo.app — Zibo is a chubby, cute 3D cartoon mascot and the user's 'digital buddy' "
     "in a mobile app (Google Play) for goal tracking, habits, gratitude, mood and money/savings. "
     "Voice: Zibo himself talking — warm, supportive, playful, motivating friend; never preachy or corporate. "
-    "Language: English."
+    "Language: Turkish. Write the caption in natural, everyday Turkish (sen dili, samimi; not a translation). "
+    "Hashtags: mostly Turkish (e.g. motivasyon, aliskanlik, hedef, sukran, kisiselgelisim; no Turkish "
+    "characters in hashtags), plus 1-2 English ones if they fit. Call to action in Turkish, e.g. "
+    "\"Google Play'de ücretsiz. Link profilde!\""
 )
 
 PROMPT = """Write an Instagram photo caption and hashtags.
