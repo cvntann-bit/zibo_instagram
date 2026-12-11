@@ -38,6 +38,9 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           FIXED_HASHTAGS: ziboapp
           DEFAULT_PLATFORMS: instagram
+          # Günde 4 reels (İstanbul). Her saat için cron-job.org'da aynı saatte workflow_dispatch tetiği OLMALI.
+          REELS_SLOTS: "09:00,13:00,17:00,21:00"
+          REELS_ORDER: karisik   # yeni reels kuyruğa rastgele yere girer
         run: python main.py --once
 
       - name: Durumu depoya kaydet

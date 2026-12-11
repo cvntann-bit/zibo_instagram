@@ -174,6 +174,27 @@ def _read_note(path: str) -> str:
     return ""
 
 
+REELS_ORDER = os.getenv("REELS_ORDER", "karisik")  # karisik | sirali
+
+
+def _insert_new(posts: list, item: dict) -> None:
+    """Yeni gönderiyi listeye ekler. Reels + REELS_ORDER=karisik ise bekleyen reels'lerin arasına
+    rastgele bir yere koyar (sıradaki ilk reels yerinde kalır); böylece aynı şablonun videoları art arda
+    gitmez. Bot reels'i posts.json'daki KONUMA göre seçer (pick_next → cands[0]), dosya adına göre değil."""
+    import random
+    if not (is_reel(item) and REELS_ORDER == "karisik"):
+        posts.append(item)
+        return
+    done = load_state().get("posts", {})
+    pend = [i for i, p in enumerate(posts) if is_reel(p)
+            and not any(r.get("status") == "done" for r in done.get(p["id"], {}).values())]
+    if len(pend) < 2:
+        posts.append(item)
+        return
+    slots = pend[1:] + [len(posts)]  # ilk bekleyenden SONRAKİ herhangi bir yer
+    posts.insert(random.choice(slots), item)
+
+
 def scan(dry_run: bool, max_captions: int = 0) -> None:
     """max_captions > 0 ise bu çalıştırmada en fazla o kadar açıklama üretir
     (GitHub Actions'ta 150 postu tek seferde yazıp süreyi aşmamak için)."""
@@ -187,7 +208,7 @@ def scan(dry_run: bool, max_captions: int = 0) -> None:
         if item is None:
             item = {"id": found["id"], "files": found["files"], "caption": "", "hashtags": [],
                     "platforms": DEFAULT_PLATFORMS, "approved": AUTO_APPROVE}
-            posts.append(item)
+            _insert_new(posts, item)
             by_id[item["id"]] = item
             changed = True
             log.info("Yeni gönderi bulundu: %s (%d dosya)", item["id"], len(item["files"]))
