@@ -1,0 +1,51 @@
+name: Reels performans raporu
+
+on:
+  schedule:
+    - cron: "37 5 * * *"   # her gün 08:37 İstanbul
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-bot
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # repo videolar yüzünden büyük; yalnız betikleri ve raporu çek
+          sparse-checkout: |
+            instagram.py
+            insights.py
+            reports
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Raporu üret
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python insights.py
+
+      - name: Raporu kaydet
+        run: |
+          git config user.name "zibo-bot"
+          git config user.email "zibo-bot@users.noreply.github.com"
+          git add reports
+          if ! git diff --cached --quiet; then
+            git commit -m "Reels performans raporu [skip ci]"
+            git pull --rebase
+            git push
+          fi
