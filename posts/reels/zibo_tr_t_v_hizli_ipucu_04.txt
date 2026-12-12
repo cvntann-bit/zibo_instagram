@@ -1,0 +1,8 @@
+VİDEO: Zibo reels (hizli_ipucu şablonu), ~9 sn (dikey 9:16, animasyon + Türkçe seslendirme, müzik + efektler)
+SESLENDİRME: @quote
+KAYNAK/HESAP: söz: money_quotes.dart #16
+AÇIKLAMA YÖNÜ: Kısa günlük ipucu; samimi, kanka tonu.
+
+UYGULAMA GERÇEKLERİ (yalnızca bunları kullan): Zibo, Android için ücretsiz bir "dijital kanka" uygulaması (yalnızca Google Play). Hedef takibi, su takibi, şükran günlüğü, ruh hali, rüya günlüğü, manifest günlüğü, para ve birikim, odak sayacı modülleri var. Görev tamamlayınca Zibo Coin (ZC) kazanılır; ZC ile 40+ kostüm ve tema, Zibo'nun Evi için mobilya/boya alınır. Rozetler, günlük seri ve Seri Dondurucu (Streak Freeze), 7 mini oyunlu Oyun Salonu var. Zibo'nun Evi: mutfak, banyo, yatak odası, salon; dekor + besleme, banyo, uyku bakımı. Altın Saray (Pro) ve Elmas (Pro+) eşya serileri abonelikle açılır.
+
+GÖREV: Bu video için TÜRKÇE bir Instagram Reels açıklaması yaz: 1-3 kısa, samimi, eğlenceli cümle (ekrandaki yazıyı aynen tekrarlama), sonra "Google Play'de ücretsiz. Link profilde!" gibi bir çağrı. KURALLAR: sağlık, tıbbi veya gelir iddiası yok; sahte yorum veya kullanıcı sayısı yok; fiyat ve iOS yok; uygulama gerçeklerinin dışında özellik uydurma; en fazla 2 emoji.
