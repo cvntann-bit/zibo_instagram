@@ -1,14 +1,17 @@
-# Reels performans raporu — 2026-12-13 20:20
+# Reels performans raporu — 2026-12-14 23:23
 
-Hesap: @zibo.app · takipçi 43 · gönderi 16
+Hesap: @zibo.app · takipçi 43 · gönderi 19
 
-Son 16 Reels: medyan görüntülenme **116**, en yüksek 1128, medyan ort. izleme **3.2 sn**
+Son 19 Reels: medyan görüntülenme **113**, en yüksek 1128, medyan ort. izleme **3.6 sn**
 
 | Tarih | İlk satır | Görüntülenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-13 18:03 | [Ay başı: "bu ay kesin biriktiricem" 💪 Ay ortası: kahve kahve](https://www.instagram.com/reel/Dg5ehYiK7mG/) | 6 | 4 | 2.0 | 0 | 0 | 0 | 0 |
-| 2026-12-13 14:02 | [Bugün moralin nasıl, hiç durup düşündün mü? Tek dokunuşla ru](https://www.instagram.com/reel/Dg5DAxzgoiD/) | 1 | 1 | 6.3 | 0 | 0 | 0 | 0 |
-| 2026-12-13 10:03 | [Bu siluet kimin, bil bakalım? İlk tahminini yorumlara yaz, d](https://www.instagram.com/reel/Dg4nmoSs61z/) | 4 | 3 | 1.7 | 0 | 0 | 0 | 0 |
+| 2026-12-14 18:02 | ["Nasılsın?" "İyiyim" derken içimden 😐 geçenler bir ben miyim](https://www.instagram.com/reel/Dg8DSllgYZ2/) | 81 | 63 | 3.1 | 1 | 0 | 0 | 0 |
+| 2026-12-14 14:02 | [Cüzdanın da senden bu üçünü istiyor 💰 Kaydet, sonra lazım ol](https://www.instagram.com/reel/Dg7n0ROihPN/) | 19 | 16 | 3.6 | 1 | 0 | 0 | 0 |
+| 2026-12-14 10:03 | [16 farklı salon arasından hangisi sana en çok benziyor? Ekra](https://www.instagram.com/reel/Dg7MZRNTp_7/) | 35 | 24 | 6.7 | 0 | 0 | 0 | 0 |
+| 2026-12-13 18:03 | [Ay başı: "bu ay kesin biriktiricem" 💪 Ay ortası: kahve kahve](https://www.instagram.com/reel/Dg5ehYiK7mG/) | 121 | 108 | 2.2 | 0 | 0 | 0 | 0 |
+| 2026-12-13 14:02 | [Bugün moralin nasıl, hiç durup düşündün mü? Tek dokunuşla ru](https://www.instagram.com/reel/Dg5DAxzgoiD/) | 2 | 3 | 4.8 | 0 | 0 | 0 | 0 |
+| 2026-12-13 10:03 | [Bu siluet kimin, bil bakalım? İlk tahminini yorumlara yaz, d](https://www.instagram.com/reel/Dg4nmoSs61z/) | 5 | 4 | 2.2 | 0 | 0 | 0 | 0 |
 | 2026-12-13 06:02 | [25 dakika, telefona dokunmadan tam odak! Bence yapamazsın am](https://www.instagram.com/reel/Dg4MFdXPa4P/) | 4 | 3 | 2.2 | 0 | 0 | 0 | 0 |
 | 2026-12-12 18:02 | [Bu siluet kim acaba? 👨‍🚀 İlk saniyede tahminini yorumlara ya](https://www.instagram.com/reel/Dg25sDZiTU_/) | 4 | 3 | 2.4 | 0 | 0 | 0 | 0 |
 | 2026-12-12 14:02 | [7 gün üst üste beni açmaya var mısın? Bazı günler unutayazdı](https://www.instagram.com/reel/Dg2eNpLSaqc/) | 48 | 40 | 4.0 | 0 | 0 | 0 | 0 |
