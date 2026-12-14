@@ -1667,6 +1667,13 @@
         "media_id": "17957013066315630",
         "at": "2026-12-13T21:03:16.068719+03:00"
       }
+    },
+    "reels/zibo_tr_22_pick_living.mp4": {
+      "instagram": {
+        "attempts": 1,
+        "status": "failed",
+        "error": "{'message': 'An unexpected error has occurred. Please retry your request later.', 'type': 'OAuthException', 'is_transient': True, 'code': 2, 'fbtrace_id': 'A_9diePsmiUhFlqnFmI6MvW'}"
+      }
     }
   },
   "fired_slots": [],
