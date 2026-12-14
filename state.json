@@ -1671,8 +1671,10 @@
     "reels/zibo_tr_22_pick_living.mp4": {
       "instagram": {
         "attempts": 1,
-        "status": "failed",
-        "error": "{'message': 'An unexpected error has occurred. Please retry your request later.', 'type': 'OAuthException', 'is_transient': True, 'code': 2, 'fbtrace_id': 'A_9diePsmiUhFlqnFmI6MvW'}"
+        "status": "done",
+        "error": "{'message': 'An unexpected error has occurred. Please retry your request later.', 'type': 'OAuthException', 'is_transient': True, 'code': 2, 'fbtrace_id': 'A_9diePsmiUhFlqnFmI6MvW'}",
+        "media_id": "18383165938242919",
+        "at": "2026-12-14T13:03:29.616282+03:00"
       }
     }
   },
