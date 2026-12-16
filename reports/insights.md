@@ -1,18 +1,21 @@
-# Reels performans raporu — 2026-12-16 01:31
+# Reels performans raporu — 2026-12-16 16:18
 
-Hesap: @zibo.app · takipçi 43 · gönderi 23
+Hesap: @zibo.app · takipçi 43 · gönderi 26
 
-Son 23 Reels: medyan görüntülenme **113**, en yüksek 1128, medyan ort. izleme **3.7 sn**
+Son 26 Reels: medyan görüntülenme **113**, en yüksek 1128, medyan ort. izleme **3.7 sn**
 
 | Tarih | İlk satır | Görüntülenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-15 18:02 | [Bu hafta odak sayacımda yeşiller çoğaldı, ben de gurur duydu](https://www.instagram.com/reel/Dg-oDlZSK-l/) | 108 | 66 | 3.7 | 0 | 0 | 0 | 0 |
-| 2026-12-15 14:02 | [7 gün boyunca su içme meydan okumasını tamamladım, dördüncü ](https://www.instagram.com/reel/Dg-MmE7Mx2F/) | 18 | 14 | 4.9 | 1 | 0 | 0 | 0 |
+| 2026-12-16 14:02 | [Bu hafta bardak bardak su içtim, yeşil günler hedefi geçti b](https://www.instagram.com/reel/DhAxZ88KMVh/) | 130 | 114 | 4.6 | 0 | 0 | 0 | 0 |
+| 2026-12-16 10:02 | [Bu siluet kim olabilir diye bi düşün bakalım 💭 İlk tahminini](https://www.instagram.com/reel/DhAV9UiTPpP/) | 2 | 1 | 3.5 | 0 | 0 | 0 | 0 |
+| 2026-12-16 06:02 | [Rozet avı başladı, toplam 30 tane bekliyor seni! Sence ilk h](https://www.instagram.com/reel/Dg_6cd_uOea/) | 22 | 20 | 3.1 | 0 | 0 | 0 | 0 |
+| 2026-12-15 18:02 | [Bu hafta odak sayacımda yeşiller çoğaldı, ben de gurur duydu](https://www.instagram.com/reel/Dg-oDlZSK-l/) | 113 | 70 | 3.8 | 0 | 0 | 0 | 0 |
+| 2026-12-15 14:02 | [7 gün boyunca su içme meydan okumasını tamamladım, dördüncü ](https://www.instagram.com/reel/Dg-MmE7Mx2F/) | 22 | 18 | 4.2 | 1 | 0 | 0 | 0 |
 | 2026-12-15 10:02 | [Şans çarkı döndü, en büyük ödül ortaya çıktı! A mı B mi, bil](https://www.instagram.com/reel/Dg9xIU6BFSx/) | 8 | 3 | 5.3 | 0 | 0 | 0 | 0 |
 | 2026-12-15 06:02 | [Gece 11, moral sıfır ama bir bakmışsın çayın tadı hâlâ güzel](https://www.instagram.com/reel/Dg9Vr3-I4v0/) | 134 | 121 | 4.9 | 1 | 0 | 0 | 0 |
 | 2026-12-14 18:02 | ["Nasılsın?" "İyiyim" derken içimden 😐 geçenler bir ben miyim](https://www.instagram.com/reel/Dg8DSllgYZ2/) | 123 | 104 | 3.2 | 1 | 0 | 0 | 0 |
 | 2026-12-14 14:02 | [Cüzdanın da senden bu üçünü istiyor 💰 Kaydet, sonra lazım ol](https://www.instagram.com/reel/Dg7n0ROihPN/) | 38 | 33 | 2.7 | 1 | 0 | 0 | 0 |
-| 2026-12-14 10:03 | [16 farklı salon arasından hangisi sana en çok benziyor? Ekra](https://www.instagram.com/reel/Dg7MZRNTp_7/) | 45 | 30 | 6.9 | 0 | 0 | 0 | 0 |
+| 2026-12-14 10:03 | [16 farklı salon arasından hangisi sana en çok benziyor? Ekra](https://www.instagram.com/reel/Dg7MZRNTp_7/) | 46 | 31 | 6.7 | 0 | 0 | 0 | 0 |
 | 2026-12-13 18:03 | [Ay başı: "bu ay kesin biriktiricem" 💪 Ay ortası: kahve kahve](https://www.instagram.com/reel/Dg5ehYiK7mG/) | 121 | 108 | 2.2 | 0 | 0 | 0 | 0 |
 | 2026-12-13 14:02 | [Bugün moralin nasıl, hiç durup düşündün mü? Tek dokunuşla ru](https://www.instagram.com/reel/Dg5DAxzgoiD/) | 2 | 3 | 4.8 | 0 | 0 | 0 | 0 |
 | 2026-12-13 10:03 | [Bu siluet kimin, bil bakalım? İlk tahminini yorumlara yaz, d](https://www.instagram.com/reel/Dg4nmoSs61z/) | 5 | 4 | 2.2 | 0 | 0 | 0 | 0 |
