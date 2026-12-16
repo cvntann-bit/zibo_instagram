@@ -1,6 +1,7 @@
 # gizli anahtarlar ASLA depoya girmez
 .env
 tokens.json
+.tiktok_new_refresh
 # yerel dosyalar
 *.exe
 bot.log

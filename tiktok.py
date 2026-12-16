@@ -7,7 +7,13 @@ paylaşımlar gizli düşer, sonra uygulamadan elle "Herkes"e açman gerekir.
 
 - Videolar: FILE_UPLOAD ile yerel dosyadan parça parça yüklenir.
 - Fotoğraflar: yalnızca PULL_FROM_URL (doğrulanmış domain) desteklenir.
-Access token 24 saatte biter; refresh_token ile otomatik yenilenir (tokens.json).
+Access token 24 saatte biter; refresh_token ile otomatik yenilenir.
+Token kaynağı: TIKTOK_REFRESH_TOKEN ortam değişkeni (GitHub secret) ya da yerelde tokens.json.
+Depo HERKESE AÇIK: tokens.json asla commit edilmez (.gitignore). TikTok refresh_token'ı değiştirirse yenisi
+.tiktok_new_refresh dosyasına yazılır; iş akışı onu secret'a aktarıp dosyayı siler.
+
+Taslak (inbox) modu: upload_to_inbox() videoyu kullanıcının TikTok gelen kutusuna gönderir, kullanıcı uygulamada
+açıklamayı ekleyip "Paylaş"a basar. Denetimsiz uygulamada herkese açık paylaşımın tek yolu bu (video.upload izni).
 """
 import json
 import os
@@ -34,6 +40,10 @@ class TikTokClient:
 
     # ---------- token yönetimi ----------
     def _load_tokens(self) -> dict:
+        env_rt = os.getenv("TIKTOK_REFRESH_TOKEN", "").strip()
+        if env_rt:  # GitHub secret: access_token yok, ilk istekte yenilenir
+            self.token_file = None
+            return {"tiktok": {"access_token": "", "refresh_token": env_rt, "expires_at": 0}}
         if not os.path.exists(self.token_file):
             raise TikTokError(
                 f"{self.token_file} yok. OAuth ile alınan access_token ve refresh_token'ı "
@@ -42,6 +52,11 @@ class TikTokClient:
             return json.load(f)
 
     def _save_tokens(self) -> None:
+        if self.token_file is None:  # secret modu: yalnız değişen refresh_token'ı iş akışına bırak
+            if self.tokens["tiktok"]["refresh_token"] != os.getenv("TIKTOK_REFRESH_TOKEN", "").strip():
+                with open(".tiktok_new_refresh", "w", encoding="utf-8") as f:
+                    f.write(self.tokens["tiktok"]["refresh_token"])
+            return
         with open(self.token_file, "w", encoding="utf-8") as f:
             json.dump(self.tokens, f, indent=2)
 
@@ -94,7 +109,7 @@ class TikTokClient:
         while time.time() - start < timeout:
             data = self._post("/post/publish/status/fetch/", {"publish_id": publish_id})
             status = data.get("status")
-            if status == "PUBLISH_COMPLETE":
+            if status in ("PUBLISH_COMPLETE", "SEND_TO_USER_INBOX"):
                 return publish_id
             if status == "FAILED":
                 raise TikTokError(f"Paylaşım başarısız: {data.get('fail_reason')}")
@@ -143,6 +158,36 @@ class TikTokClient:
                     raise TikTokError(f"Parça {i + 1}/{chunks} yüklenemedi: {resp.status_code}")
 
         return self._wait(publish_id)
+
+    def _upload_chunks(self, upload_url: str, video_path: str, size: int, chunk_size: int, chunks: int) -> None:
+        with open(video_path, "rb") as f:
+            for i in range(chunks):
+                start = i * chunk_size
+                end = size - 1 if i == chunks - 1 else start + chunk_size - 1
+                f.seek(start)
+                part = f.read(end - start + 1)
+                resp = requests.put(upload_url, data=part, headers={
+                    "Content-Type": "video/mp4",
+                    "Content-Length": str(len(part)),
+                    "Content-Range": f"bytes {start}-{end}/{size}",
+                }, timeout=600)
+                if resp.status_code not in (200, 201, 206):
+                    raise TikTokError(f"Parça {i + 1}/{chunks} yüklenemedi: {resp.status_code}")
+
+    def upload_to_inbox(self, video_path: str) -> str:
+        """Videoyu taslak olarak kullanıcının TikTok gelen kutusuna gönderir (video.upload izni)."""
+        size = os.path.getsize(video_path)
+        if size <= 64 * MB:
+            chunk_size, chunks = size, 1
+        else:
+            chunk_size = 10 * MB
+            chunks = size // chunk_size
+        data = self._post("/post/publish/inbox/video/init/", {
+            "source_info": {"source": "FILE_UPLOAD", "video_size": size,
+                            "chunk_size": chunk_size, "total_chunk_count": chunks},
+        })
+        self._upload_chunks(data["upload_url"], video_path, size, chunk_size, chunks)
+        return self._wait(data["publish_id"])
 
     def publish_photos(self, image_urls: list, caption: str, title: str = "") -> str:
         data = self._post("/post/publish/content/init/", {
