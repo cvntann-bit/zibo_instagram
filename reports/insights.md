@@ -1,14 +1,17 @@
-# Reels performans raporu — 2026-12-16 16:18
+# Reels performans raporu — 2026-12-17 11:54
 
-Hesap: @zibo.app · takipçi 43 · gönderi 26
+Hesap: @zibo.app · takipçi 43 · gönderi 29
 
-Son 26 Reels: medyan görüntülenme **113**, en yüksek 1128, medyan ort. izleme **3.7 sn**
+Son 29 Reels: medyan görüntülenme **113**, en yüksek 1128, medyan ort. izleme **3.7 sn**
 
 | Tarih | İlk satır | Görüntülenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-16 14:02 | [Bu hafta bardak bardak su içtim, yeşil günler hedefi geçti b](https://www.instagram.com/reel/DhAxZ88KMVh/) | 130 | 114 | 4.6 | 0 | 0 | 0 | 0 |
-| 2026-12-16 10:02 | [Bu siluet kim olabilir diye bi düşün bakalım 💭 İlk tahminini](https://www.instagram.com/reel/DhAV9UiTPpP/) | 2 | 1 | 3.5 | 0 | 0 | 0 | 0 |
-| 2026-12-16 06:02 | [Rozet avı başladı, toplam 30 tane bekliyor seni! Sence ilk h](https://www.instagram.com/reel/Dg_6cd_uOea/) | 22 | 20 | 3.1 | 0 | 0 | 0 | 0 |
+| 2026-12-17 10:02 | [Salonumu dondum az önce, ZC biriktirip böyle bir glow-up yap](https://www.instagram.com/reel/DhC6uJeBpbk/) | 99 | 81 | 3.7 | 1 | 0 | 0 | 0 |
+| 2026-12-17 06:02 | [Bildirimleri kapat, süreyi seç, ben de yanında odaklanayım 🎯](https://www.instagram.com/reel/DhCfPFEOPLX/) | 1 | 1 | 4.1 | 0 | 0 | 0 | 0 |
+| 2026-12-16 18:04 | [Bir gün kaçırdın diye seriyi bozma dostum, Streak Freeze tam](https://www.instagram.com/reel/DhBNBrzB78M/) | 136 | 120 | 2.6 | 0 | 0 | 0 | 0 |
+| 2026-12-16 14:02 | [Bu hafta bardak bardak su içtim, yeşil günler hedefi geçti b](https://www.instagram.com/reel/DhAxZ88KMVh/) | 148 | 130 | 4.3 | 0 | 0 | 0 | 0 |
+| 2026-12-16 10:02 | [Bu siluet kim olabilir diye bi düşün bakalım 💭 İlk tahminini](https://www.instagram.com/reel/DhAV9UiTPpP/) | 4 | 3 | 2.6 | 0 | 0 | 0 | 0 |
+| 2026-12-16 06:02 | [Rozet avı başladı, toplam 30 tane bekliyor seni! Sence ilk h](https://www.instagram.com/reel/Dg_6cd_uOea/) | 31 | 29 | 2.4 | 0 | 0 | 0 | 0 |
 | 2026-12-15 18:02 | [Bu hafta odak sayacımda yeşiller çoğaldı, ben de gurur duydu](https://www.instagram.com/reel/Dg-oDlZSK-l/) | 113 | 70 | 3.8 | 0 | 0 | 0 | 0 |
 | 2026-12-15 14:02 | [7 gün boyunca su içme meydan okumasını tamamladım, dördüncü ](https://www.instagram.com/reel/Dg-MmE7Mx2F/) | 22 | 18 | 4.2 | 1 | 0 | 0 | 0 |
 | 2026-12-15 10:02 | [Şans çarkı döndü, en büyük ödül ortaya çıktı! A mı B mi, bil](https://www.instagram.com/reel/Dg9xIU6BFSx/) | 8 | 3 | 5.3 | 0 | 0 | 0 | 0 |
