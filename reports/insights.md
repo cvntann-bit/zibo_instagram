@@ -1,18 +1,20 @@
-# Reels performans raporu — 2026-12-19 10:59
+# Reels performans raporu — 2026-12-20 11:07
 
-Hesap: @zibo.app · takipçi 44 · gönderi 37
+Hesap: @zibo.app · takipçi 44 · gönderi 39
 
-Son 37 Reels: medyan görüntülenme **121**, en yüksek 1307, medyan ort. izleme **3.8 sn**
+Son 39 Reels: medyan görüntülenme **118**, en yüksek 1312, medyan ort. izleme **3.8 sn**
 
 | Tarih | İlk satır | Görüntülenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-19 10:03 | ['İyiyim' dedim ama içimden geçen başkaydı 😅 Zibo'ya içini dö](https://www.instagram.com/reel/DhIEVdsPygT/) | 134 | 82 | 6.3 | 1 | 0 | 0 | 1 |
-| 2026-12-19 06:02 | [Kostüm kapışması başladı: Kovboy mu, Sanatçı mı? 🤠 ZC birikt](https://www.instagram.com/reel/DhHo08aSKOy/) | 1 | 1 | 0.9 | 0 | 0 | 0 | 0 |
-| 2026-12-18 18:02 | [730 litre! Bir yılda içeceğin suyu duyunca ben bile şaşırdım](https://www.instagram.com/reel/DhGWc2qPPgo/) | 1307 | 1127 | 6.3 | 4 | 0 | 1 | 3 |
-| 2026-12-18 14:02 | [{"caption": "7 gün, 7 kutu, bir sürü hayal! Manifest günlüğü](https://www.instagram.com/reel/DhF6-0UMdE-/) | 144 | 107 | 4.4 | 0 | 0 | 0 | 0 |
+| 2026-12-19 18:02 | [Bir yılda 525.600 dakika var ⏳ Bugün kaç dakikayı kendine ay](https://www.instagram.com/reel/DhI7OmwtQ-K/) | 2 | 2 | 2.6 | 0 | 0 | 0 | 0 |
+| 2026-12-19 14:02 | [7 gün, 7 hedef, bir de senin cesur arkadaşın lazım 💪 Bunu as](https://www.instagram.com/reel/DhIfyMahSs0/) | 4 | 3 | 8.4 | 1 | 0 | 0 | 0 |
+| 2026-12-19 10:03 | ['İyiyim' dedim ama içimden geçen başkaydı 😅 Zibo'ya içini dö](https://www.instagram.com/reel/DhIEVdsPygT/) | 183 | 157 | 5.4 | 1 | 0 | 0 | 1 |
+| 2026-12-19 06:02 | [Kostüm kapışması başladı: Kovboy mu, Sanatçı mı? 🤠 ZC birikt](https://www.instagram.com/reel/DhHo08aSKOy/) | 3 | 3 | 1.2 | 0 | 0 | 0 | 0 |
+| 2026-12-18 18:02 | [730 litre! Bir yılda içeceğin suyu duyunca ben bile şaşırdım](https://www.instagram.com/reel/DhGWc2qPPgo/) | 1312 | 1131 | 6.3 | 4 | 0 | 1 | 3 |
+| 2026-12-18 14:02 | [{"caption": "7 gün, 7 kutu, bir sürü hayal! Manifest günlüğü](https://www.instagram.com/reel/DhF6-0UMdE-/) | 145 | 108 | 4.3 | 0 | 0 | 0 | 0 |
 | 2026-12-18 10:02 | [7 gün, her gün bir kutu dolsun, sonunda rozet senin olsun! K](https://www.instagram.com/reel/DhFfgPUsZ1X/) | 129 | 115 | 3.6 | 0 | 0 | 0 | 0 |
 | 2026-12-18 06:03 | [Kostüm kapışması başlasın: astronot mu daha havalı yoksa sib](https://www.instagram.com/reel/DhFEE9DpVfp/) | 177 | 151 | 4.9 | 0 | 0 | 0 | 0 |
-| 2026-12-17 18:03 | [Odaklanmak süper güç değil, küçük bir düzen işi 🎯 Tek iş, bi](https://www.instagram.com/reel/DhDxrIUM-yz/) | 130 | 119 | 2.3 | 0 | 0 | 0 | 0 |
+| 2026-12-17 18:03 | [Odaklanmak süper güç değil, küçük bir düzen işi 🎯 Tek iş, bi](https://www.instagram.com/reel/DhDxrIUM-yz/) | 131 | 120 | 2.3 | 0 | 0 | 0 | 0 |
 | 2026-12-17 14:03 | [Kostüm kapışması zamanı: Korsan Zibo mu, Samuray Zibo mu? 🏴‍](https://www.instagram.com/reel/DhDWPH8JERV/) | 465 | 434 | 4.1 | 2 | 0 | 3 | 0 |
 | 2026-12-17 10:02 | [Salonumu dondum az önce, ZC biriktirip böyle bir glow-up yap](https://www.instagram.com/reel/DhC6uJeBpbk/) | 123 | 102 | 3.5 | 1 | 0 | 0 | 0 |
 | 2026-12-17 06:02 | [Bildirimleri kapat, süreyi seç, ben de yanında odaklanayım 🎯](https://www.instagram.com/reel/DhCfPFEOPLX/) | 4 | 3 | 5.9 | 0 | 0 | 0 | 0 |
