@@ -1,11 +1,12 @@
-# Reels performans raporu — 2026-12-22 12:57
+# Reels performans raporu — 2026-12-23 12:40
 
-Hesap: @zibo.app · takipçi 43 · gönderi 41
+Hesap: @zibo.app · takipçi 43 · gönderi 42
 
-Son 41 Reels: medyan görüntülenme **118**, en yüksek 1313, medyan ort. izleme **3.9 sn**
+Son 42 Reels: medyan görüntülenme **116**, en yüksek 1313, medyan ort. izleme **4.0 sn**
 
 | Tarih | İlk satır | Görüntülenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-22 18:02 | [Günde 10 sayfa = yılda 12 kitap 📚 Bu yıl kaç kitap okudun? Y](https://www.instagram.com/reel/DhQpp5tqWzV/) | 3 | 2 | 5.3 | 0 | 0 | 0 | 0 |
 | 2026-12-21 18:03 | [Günde 1 küçük hedef = yılda 365 zafer 🏆 Bugünkü hedefin ne? ](https://www.instagram.com/reel/DhOE6CrKVMj/) | 3 | 3 | 3.6 | 0 | 0 | 0 | 0 |
 | 2026-12-20 18:02 | [Bir yılda 104 gün hafta sonu 🌿 Kaçını gerçekten kendine ayır](https://www.instagram.com/reel/DhLgBfBqtjA/) | 4 | 2 | 10.9 | 0 | 0 | 0 | 0 |
 | 2026-12-19 18:02 | [Bir yılda 525.600 dakika var ⏳ Bugün kaç dakikayı kendine ay](https://www.instagram.com/reel/DhI7OmwtQ-K/) | 5 | 4 | 6.9 | 1 | 0 | 0 | 0 |
@@ -27,7 +28,7 @@ Son 41 Reels: medyan görüntülenme **118**, en yüksek 1313, medyan ort. izlem
 | 2026-12-15 18:02 | [Bu hafta odak sayacımda yeşiller çoğaldı, ben de gurur duydu](https://www.instagram.com/reel/Dg-oDlZSK-l/) | 113 | 70 | 3.8 | 0 | 0 | 0 | 0 |
 | 2026-12-15 14:02 | [7 gün boyunca su içme meydan okumasını tamamladım, dördüncü ](https://www.instagram.com/reel/Dg-MmE7Mx2F/) | 22 | 18 | 4.2 | 1 | 0 | 0 | 0 |
 | 2026-12-15 10:02 | [Şans çarkı döndü, en büyük ödül ortaya çıktı! A mı B mi, bil](https://www.instagram.com/reel/Dg9xIU6BFSx/) | 8 | 3 | 5.3 | 0 | 0 | 0 | 0 |
-| 2026-12-15 06:02 | [Gece 11, moral sıfır ama bir bakmışsın çayın tadı hâlâ güzel](https://www.instagram.com/reel/Dg9Vr3-I4v0/) | 134 | 121 | 4.9 | 1 | 0 | 0 | 0 |
+| 2026-12-15 06:02 | [Gece 11, moral sıfır ama bir bakmışsın çayın tadı hâlâ güzel](https://www.instagram.com/reel/Dg9Vr3-I4v0/) | 135 | 122 | 4.9 | 1 | 0 | 0 | 0 |
 | 2026-12-14 18:02 | ["Nasılsın?" "İyiyim" derken içimden 😐 geçenler bir ben miyim](https://www.instagram.com/reel/Dg8DSllgYZ2/) | 123 | 104 | 3.2 | 1 | 0 | 0 | 0 |
 | 2026-12-14 14:02 | [Cüzdanın da senden bu üçünü istiyor 💰 Kaydet, sonra lazım ol](https://www.instagram.com/reel/Dg7n0ROihPN/) | 39 | 34 | 2.6 | 1 | 0 | 0 | 0 |
 | 2026-12-14 10:03 | [16 farklı salon arasından hangisi sana en çok benziyor? Ekra](https://www.instagram.com/reel/Dg7MZRNTp_7/) | 46 | 31 | 6.7 | 0 | 0 | 0 | 0 |
