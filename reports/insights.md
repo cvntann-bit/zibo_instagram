@@ -1,12 +1,13 @@
-# Reels performans raporu — 2026-12-23 12:40
+# Reels performans raporu — 2026-12-24 12:46
 
-Hesap: @zibo.app · takipçi 43 · gönderi 42
+Hesap: @zibo.app · takipçi 43 · gönderi 43
 
-Son 42 Reels: medyan görüntülenme **116**, en yüksek 1313, medyan ort. izleme **4.0 sn**
+Son 43 Reels: medyan görüntülenme **113**, en yüksek 1313, medyan ort. izleme **4.0 sn**
 
 | Tarih | İlk satır | Görüntülenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-22 18:02 | [Günde 10 sayfa = yılda 12 kitap 📚 Bu yıl kaç kitap okudun? Y](https://www.instagram.com/reel/DhQpp5tqWzV/) | 3 | 2 | 5.3 | 0 | 0 | 0 | 0 |
+| 2026-12-23 18:01 | [Günde 25 dakika odak = yılda 152 saat 🎯 Sen günde kaç dakika](https://www.instagram.com/reel/DhTOSXbKvqS/) | 2 | 2 | 10.0 | 0 | 0 | 0 | 0 |
+| 2026-12-22 18:02 | [Günde 10 sayfa = yılda 12 kitap 📚 Bu yıl kaç kitap okudun? Y](https://www.instagram.com/reel/DhQpp5tqWzV/) | 3 | 2 | 4.0 | 0 | 0 | 0 | 0 |
 | 2026-12-21 18:03 | [Günde 1 küçük hedef = yılda 365 zafer 🏆 Bugünkü hedefin ne? ](https://www.instagram.com/reel/DhOE6CrKVMj/) | 3 | 3 | 3.6 | 0 | 0 | 0 | 0 |
 | 2026-12-20 18:02 | [Bir yılda 104 gün hafta sonu 🌿 Kaçını gerçekten kendine ayır](https://www.instagram.com/reel/DhLgBfBqtjA/) | 4 | 2 | 10.9 | 0 | 0 | 0 | 0 |
 | 2026-12-19 18:02 | [Bir yılda 525.600 dakika var ⏳ Bugün kaç dakikayı kendine ay](https://www.instagram.com/reel/DhI7OmwtQ-K/) | 5 | 4 | 6.9 | 1 | 0 | 0 | 0 |
