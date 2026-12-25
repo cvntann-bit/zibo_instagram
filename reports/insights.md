@@ -1,11 +1,12 @@
-# Reels performans raporu — 2026-12-24 12:46
+# Reels performans raporu — 2026-12-25 12:35
 
-Hesap: @zibo.app · takipçi 43 · gönderi 43
+Hesap: @zibo.app · takipçi 43 · gönderi 44
 
-Son 43 Reels: medyan görüntülenme **113**, en yüksek 1313, medyan ort. izleme **4.0 sn**
+Son 44 Reels: medyan görüntülenme **113**, en yüksek 1313, medyan ort. izleme **4.0 sn**
 
 | Tarih | İlk satır | Görüntülenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-24 18:01 | [Bir yılda 52 pazartesi var 😅 Sen hangisinde başlayacaksın? B](https://www.instagram.com/reel/DhVzEnEBGdq/) | 4 | 2 | 4.0 | 0 | 0 | 0 | 0 |
 | 2026-12-23 18:01 | [Günde 25 dakika odak = yılda 152 saat 🎯 Sen günde kaç dakika](https://www.instagram.com/reel/DhTOSXbKvqS/) | 2 | 2 | 10.0 | 0 | 0 | 0 | 0 |
 | 2026-12-22 18:02 | [Günde 10 sayfa = yılda 12 kitap 📚 Bu yıl kaç kitap okudun? Y](https://www.instagram.com/reel/DhQpp5tqWzV/) | 3 | 2 | 4.0 | 0 | 0 | 0 | 0 |
 | 2026-12-21 18:03 | [Günde 1 küçük hedef = yılda 365 zafer 🏆 Bugünkü hedefin ne? ](https://www.instagram.com/reel/DhOE6CrKVMj/) | 3 | 3 | 3.6 | 0 | 0 | 0 | 0 |
