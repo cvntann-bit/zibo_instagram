@@ -1,12 +1,13 @@
-# Reels performans raporu — 2026-12-28 14:48
+# Reels performans raporu — 2026-12-29 13:56
 
-Hesap: @zibo.app · takipçi 43 · gönderi 47
+Hesap: @zibo.app · takipçi 43 · gönderi 48
 
-Son 47 Reels: medyan görüntülenme **118**, en yüksek 1313, medyan ort. izleme **4.1 sn**
+Son 48 Reels: medyan görüntülenme **116**, en yüksek 1313, medyan ort. izleme **4.0 sn**
 
 | Tarih | İlk satır | Görüntülenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-27 18:01 | [121 gün! Bir yılın üçte birini uyuyarak geçiriyoruz 😴 Sen bu](https://www.instagram.com/reel/DhdhdZtAI7S/) | 192 | 173 | 5.5 | 0 | 0 | 0 | 0 |
+| 2026-12-28 18:02 | [Her gün sadece %1… yıl sonunda 37 kat! 🚀 Küçük adımların güc](https://www.instagram.com/reel/DhgGV4sh7pc/) | 4 | 3 | 1.3 | 0 | 0 | 0 | 0 |
+| 2026-12-27 18:01 | [121 gün! Bir yılın üçte birini uyuyarak geçiriyoruz 😴 Sen bu](https://www.instagram.com/reel/DhdhdZtAI7S/) | 204 | 186 | 5.6 | 0 | 0 | 0 | 0 |
 | 2026-12-26 18:01 | [Günde 1 saat az telefon = yılda 15 gün 📵 O 15 günü neye ayır](https://www.instagram.com/reel/Dha8qcQArrc/) | 220 | 195 | 4.5 | 0 | 0 | 0 | 0 |
 | 2026-12-25 18:02 | [Günde 3 güzel şey = yılda 1.095 güzel an ✨ Bugünkü 3 güzel ş](https://www.instagram.com/reel/DhYX8HvzqIb/) | 599 | 536 | 5.3 | 0 | 0 | 0 | 1 |
 | 2026-12-24 18:01 | [Bir yılda 52 pazartesi var 😅 Sen hangisinde başlayacaksın? B](https://www.instagram.com/reel/DhVzEnEBGdq/) | 4 | 2 | 8.0 | 0 | 0 | 0 | 0 |
