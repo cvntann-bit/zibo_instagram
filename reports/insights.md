@@ -1,12 +1,13 @@
-# Reels performans raporu — 2026-12-30 13:08
+# Reels performans raporu — 2026-12-31 13:28
 
-Hesap: @zibo.app · takipçi 43 · gönderi 49
+Hesap: @zibo.app · takipçi 43 · gönderi 50
 
-Son 49 Reels: medyan görüntülenme **117**, en yüksek 1313, medyan ort. izleme **4.0 sn**
+Son 50 Reels: medyan görüntülenme **116**, en yüksek 1313, medyan ort. izleme **4.0 sn**
 
 | Tarih | İlk satır | Görüntülenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-29 18:02 | [Bugün sana küçük bir söz getirdim, kaydet ve gerekince aç ba](https://www.instagram.com/reel/DhirIAphR8D/) | 117 | 107 | 3.4 | 0 | 0 | 0 | 0 |
+| 2026-12-30 18:01 | [Bugün küçük bir söz bırakıyorum sana, içine iyi gelsin 🌱 Beğ](https://www.instagram.com/reel/DhlP4rLumeH/) | 5 | 2 | 9.9 | 0 | 0 | 0 | 0 |
+| 2026-12-29 18:02 | [Bugün sana küçük bir söz getirdim, kaydet ve gerekince aç ba](https://www.instagram.com/reel/DhirIAphR8D/) | 118 | 108 | 3.4 | 0 | 0 | 0 | 0 |
 | 2026-12-28 18:02 | [Her gün sadece %1… yıl sonunda 37 kat! 🚀 Küçük adımların güc](https://www.instagram.com/reel/DhgGV4sh7pc/) | 7 | 4 | 1.6 | 0 | 0 | 0 | 0 |
 | 2026-12-27 18:01 | [121 gün! Bir yılın üçte birini uyuyarak geçiriyoruz 😴 Sen bu](https://www.instagram.com/reel/DhdhdZtAI7S/) | 204 | 186 | 5.6 | 0 | 0 | 0 | 0 |
 | 2026-12-26 18:01 | [Günde 1 saat az telefon = yılda 15 gün 📵 O 15 günü neye ayır](https://www.instagram.com/reel/Dha8qcQArrc/) | 220 | 195 | 4.5 | 0 | 0 | 0 | 0 |
