@@ -1,11 +1,12 @@
-# Reels performans raporu — 2026-12-31 13:28
+# Reels performans raporu — 2027-01-01 13:57
 
-Hesap: @zibo.app · takipçi 43 · gönderi 50
+Hesap: @zibo.app · takipçi 43 · gönderi 51
 
-Son 50 Reels: medyan görüntülenme **116**, en yüksek 1313, medyan ort. izleme **4.0 sn**
+Son 51 Reels: medyan görüntülenme **113**, en yüksek 1313, medyan ort. izleme **4.0 sn**
 
 | Tarih | İlk satır | Görüntülenme | Erişim | Ort. izleme (sn) | Beğeni | Yorum | Paylaşım | Kaydetme |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-31 18:01 | [Vizyon panon tozlanmasın diye küçük bir sırrım var 👀 Hayalin](https://www.instagram.com/reel/Dhn0qamqNCq/) | 68 | 58 | 3.2 | 1 | 0 | 0 | 0 |
 | 2026-12-30 18:01 | [Bugün küçük bir söz bırakıyorum sana, içine iyi gelsin 🌱 Beğ](https://www.instagram.com/reel/DhlP4rLumeH/) | 5 | 2 | 9.9 | 0 | 0 | 0 | 0 |
 | 2026-12-29 18:02 | [Bugün sana küçük bir söz getirdim, kaydet ve gerekince aç ba](https://www.instagram.com/reel/DhirIAphR8D/) | 118 | 108 | 3.4 | 0 | 0 | 0 | 0 |
 | 2026-12-28 18:02 | [Her gün sadece %1… yıl sonunda 37 kat! 🚀 Küçük adımların güc](https://www.instagram.com/reel/DhgGV4sh7pc/) | 7 | 4 | 1.6 | 0 | 0 | 0 | 0 |
